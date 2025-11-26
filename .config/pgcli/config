@@ -1,0 +1,10 @@
+[main]
+smart_completion = True
+multi_line = True
+multi_line_mode = psql
+timing = True
+null_string = '<null>'
+enable_pager = True
+
+[alias_dsn]
+# example_dsn = postgresql://[user[:password]@][netloc][:port][/dbname]
