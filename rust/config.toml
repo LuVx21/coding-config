@@ -9,7 +9,7 @@ rr = "run --release"
 # proxy = "host:port"
 
 [source.crates-io]
-replace-with = 'tuna'
+replace-with = 'aliyun'
 
 # 阿里云
 [source.aliyun]
@@ -18,7 +18,7 @@ registry = "sparse+https://mirrors.aliyun.com/crates.io-index/"
 # 中国科学技术大学
 [source.ustc]
 #registry = "https://mirrors.ustc.edu.cn/crates.io-index"
-registry = "sparse+https://mirrors.ustc.edu.cn/crates.io-index"
+registry = "sparse+https://mirrors.ustc.edu.cn/crates.io-index/"
 
 # 上海交通大学
 [source.sjtu]
