@@ -65,7 +65,23 @@
 
 ## Token 纪律（默认始终生效，不需要我重复提醒）
 
-- 定位代码先用 grep/glob，再只读需要的行段；不要整文件通读大文件，大文件必须用 offset/limit。
+- 代码读取/定位:
+  - 指令替代(非必须, 如果使用可弹窗安装):
+    - `ast-grep` 替代 `grep`
+    - `bat` 替代 `cat`
+    - `difftastic（difft）`替代 `diff`
+    - `fd` 替代 `find`
+    - `gron` 替代探索性的 `jq`
+    - `html2text` 替代原始html
+    - `jc` 替代 `awk`/`cut`
+    - `sd` 替代 `sed`，
+    - `tldr` 替代 `man`
+    - `yq` 替代 `sed`
+  - 定位代码先用 `fd`/`ast-grep`/`grep`/`glob`等，再只读需要的行段；
+  - 对于超大输出，可以先采样观察, 随机采样或`head -500 | tail -100`;
+  - 不要整文件通读大文件，大文件必须用 `offset`/`limit`;
+  - 支持安静模式参数的命令，安静应作为默认选项, 如`git status --short`, `git diff --stat`, 或其他`-q`/`--silent`;
+  - 读取未知文件前，先 `wc -l` 看行数
 - 改动用最小 diff；不要整文件重写，不要为展示而重复粘贴已存在的代码。
 - 测试日志、构建输出、网页正文等长文本先落盘或交给 subagent，只把结论带回上下文。
 - 只在需要时加载 skill / MCP，不预加载、不调用用不到的工具。
